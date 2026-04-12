@@ -19,3 +19,8 @@ jobs:
     - name: Run Tests
       run: python -m unittest discover
 
+    - name: Install Bandit
+      run: pip install bandit
+
+    - name: Run Security Scan
+      run: bandit -r .
